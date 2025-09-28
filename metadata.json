@@ -1,0 +1,5 @@
+{
+  "name": "SalesPulse AI",
+  "description": "An AI-powered sales tracking agent that provides insights through a text-based chat. It can analyze uploaded sales data (CSV), answer questions, detect anomalies, and trigger email alerts for significant changes in merchant activity.",
+  "requestFramePermissions": []
+}
